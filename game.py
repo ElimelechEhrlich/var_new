@@ -22,8 +22,7 @@ def compare_cards(p1_card: dict, p2_card: dict)->str:
         return 'p1'
     elif p2_card > p1_card:
         return  'p2'
-    elif p1_card == p2_card:
-        return 'WAR'
+    return 'WAR'
 
 
 
