@@ -1,5 +1,5 @@
 def creat_card(rank:str, suite:str)->dict:
-    ranks = {'1': 1,
+    ranks = {
             '2': 2,
             '3': 3,
             '4': 4,
